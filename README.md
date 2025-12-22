@@ -21,7 +21,7 @@ walk-forward (out-of-sample) evaluation, and an optional Alpaca paper/live tradi
 - Risk controls: position caps, drawdown stop, flatten before close
 - Optional paper or live trading loop
 
-## Metrics Reported
+## Metrics
 - Sharpe ratio (annualized)
 - Maximum drawdown
 - Turnover
